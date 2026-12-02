@@ -100,6 +100,8 @@ terraform destroy
 ![Backend privado](docs/images/02-backend-privado.png)
 ![Prueba del endpoint S3](docs/images/03-s3-endpoint.png)
 ![Resource map de la VPC](docs/images/05-resource-map.png)
+![Resource map de la VPC](docs/images/06-resource-map.png)
+
 
 ## Estructura del proyecto
 
